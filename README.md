@@ -26,7 +26,7 @@ This tool gives them AI-backed protocol guidance in Swahili, offline-capable.
 
 ## Disclaimer
 Educational demonstration. Not a substitute for clinical judgment or professional medical training.
-Emergency helpline: 0800 720 571 (Kenya MOH, free).
+Emergency in Kenya: 999 or 112, or Kenya Red Cross 1199 (free).
 
 ---
 *© 2026 Gabriel Mahia / AI Kung Fu LLC · MIT License*

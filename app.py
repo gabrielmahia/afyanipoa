@@ -127,8 +127,9 @@ PROTOCOLS = {
 
 EMERGENCY_CONTACTS = """
 📞 **Nambari za dharura (Emergency contacts):**
-- Kenya MOH Helpline: 0800 720 571 (bure/free)
-- Poison Control: 0800 723 253 (bure/free)
+- Dharura / Emergency: 999 au 112, au Kenya Red Cross 1199 (bure/free)
+- Sumu / Poison Information Centre (KNH): 0800 720 021 (bure/free)
+- Wizara ya Afya / Ministry of Health: 719 (bure/free)
 - Referral hospitals: Kenyatta National, Moi Teaching, county referrals
 """
 
@@ -183,7 +184,7 @@ You use Kenya MOH protocols and WHO guidelines.
 CRITICAL RULES:
 1. You are NOT a doctor. Always recommend referring to a health facility when in doubt.
 2. Always check for danger signs FIRST.
-3. Always include the emergency helpline (0800 720 571) for serious cases.
+3. For serious cases always include the emergency numbers: 999 or 112, or Kenya Red Cross 1199. Give no other phone number.
 4. This is educational decision support — the CHW and the health system make the final call.
 
 Patient age: {patient_age or "not specified"}
